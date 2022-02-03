@@ -26,7 +26,7 @@ The Coin 3D SoWin source code resides on Github (https://github.com/magic-lanter
 git clone --recurse-submodules https://github.com/magic-lantern-studio/sowin sowin
 ````
 
-This will create the _sowin_ directory and set the branch to _magiclantern_, bringing in the sogui modifications made for the Magic Lantern project.
+This will create the _sowin_ directory. There are no sogui modifications made for the Magic Lantern project.
 
 Note that the master branch contains the source from the original Coin3D Sowin v1.6.1 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
 
@@ -46,7 +46,7 @@ This will create a **sowin_build** directory containing the build Makefile hiera
 
 ## Build SoWin
 
-Build the SoWin library, **SoWin.dll**:
+Build the SoWin library, **SoWin1.dll**:
 
 ````
 cmake --build sowin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
@@ -60,4 +60,4 @@ To install the library, header files and documentation, do the following:
 cmake --build sowin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
 
-The library will be installed in _C:\Coin3D/lib\SoWin.dll_. The header files will be installed in the _C:\Woin3D\include_ directory. HTML pages are populated in the _???_ directory. The manual pages are installed into _???_.
+The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _???_ directory. The manual pages are installed into _???_.
