@@ -1,4 +1,4 @@
-This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the BuildWithCMake wiki page in the coin project.
+This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -40,16 +40,17 @@ These instructions focus on building the SoWin GUI library using CMake. The inst
 Use _cmake_ to generate a build environment with Visual Studio solutions and projects.
 
 ````
-cmake -Hsowin -Bsowin_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOXT_BUILD_DOCUMENTATION=OFF
+cmake -Hsowin -Bsowin_build -G "Visual Studio 2015" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D" -DBOOST_ROOT=C:\local\boost_1_66_0 -DSOQT_BUILD_DOCUMENTATION=OFF
 ````
 
 This will create a **sowin_build** directory containing the build Makefile hierarchy.
 
 ## Build SoWin
 
-Build the SoXt library, **libSoXt.so**:
+Build the SoWin library, **SoWin.dll**:
 
 ````
+cmake --build sowin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
 
 ## Install SoWin
@@ -57,6 +58,7 @@ Build the SoXt library, **libSoXt.so**:
 To install the library, header files and documentation, do the following:
 
 ````
+cmake --build sowin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
 
-The library will be installed in _/usr/local/lib/libSoXt.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/soxt/html_ directory. The manual pages are installed into _/usr/local/man_.
+The library will be installed in _C:\Coin3D/lib\SoWin.dll_. The header files will be installed in the _C:\Woin3D\include_ directory. HTML pages are populated in the _???_ directory. The manual pages are installed into _???_.
