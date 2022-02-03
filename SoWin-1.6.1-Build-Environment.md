@@ -3,7 +3,6 @@ This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These 
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Download the Source](#download-the-source)
-* [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 * [SoWin Build Instructions](#sowin-build-instructions)
   * [Run CMake](#run-cmake)
   * [Build SoWin](#build-sowin)
