@@ -1,0 +1,1 @@
+This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the BuildWithCMake wiki page in the coin project.
