@@ -23,7 +23,7 @@ SoWin has the following dependencies:
 The Coin 3D SoWin source code resides on Github (https://github.com/magic-lantern-studio/sowin). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-git clone --recurse-submodules https://github.com/magic-lantern-studio/sowin sowin
+git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/sowin sowin
 ````
 
 This will create the _sowin_ directory. There are no sogui modifications made for the Magic Lantern project.
