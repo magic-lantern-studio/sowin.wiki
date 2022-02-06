@@ -14,9 +14,9 @@ SoWin has the following dependencies:
 
 * Git
 * Microsoft Visual Studio 2017
-* CMake
-* Boost Libraries
-* Doxygen
+* CMake v3.22.2
+* Boost Libraries v1.66.0
+* Doxygen v1.9.3
 
 # Download the Source
 
@@ -28,7 +28,7 @@ git clone --recurse-submodules --branch magiclantern https://github.com/magic-la
 
 This will create the _sowin_ directory. There are no sogui modifications made for the Magic Lantern project.
 
-Note that the master branch contains the source from the original Coin3D Sowin v1.6.1 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
+Note that the master branch contains the source from the original Coin3D Sowin v1.6.1 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 # SoWin Build Instructions
 
@@ -52,6 +52,8 @@ Build the SoWin library, **SoWin1.dll**:
 cmake --build sowin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
 
+> ℹ️ **Note**: Use "_--config Debug_" to build the debug version of the library.
+
 ## Install SoWin
 
 To install the library, header files and documentation, do the following:
@@ -59,5 +61,7 @@ To install the library, header files and documentation, do the following:
 ````
 cmake --build sowin_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
+
+> ℹ️ **Note**: Use "_--config Debug_" to install the debug version of the library.
 
 The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _???_ directory. The manual pages are installed into _???_.
