@@ -19,7 +19,7 @@ SoWin has the following dependencies:
 * Doxygen v1.9.3
 * Coin v4.0.0
 
-See [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows#build-coin) for information on installing these dependencies
+See [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows) for information on installing these dependencies.
 
 # Download the Source
 
