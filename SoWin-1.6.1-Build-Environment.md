@@ -42,7 +42,7 @@ These instructions focus on building the SoWin GUI library using CMake. The inst
 Use _cmake_ to generate a build environment with Visual Studio solutions and projects.
 
 ````
-cmake -Hsowin -Bsowin_build -G "Visual Studio 15 2017" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D" -DBOOST_ROOT=C:\local\boost_1_66_0 -DSOWIN_BUILD_DOCUMENTATION=OFF
+cmake -Hsowin -Bsowin_build -G "Visual Studio 17 2022" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D" -DBOOST_ROOT=C:\local\boost_1_66_0 -DSOWIN_BUILD_DOCUMENTATION=OFF
 ````
 
 This will create a **sowin_build** directory containing the build Makefile hierarchy.
