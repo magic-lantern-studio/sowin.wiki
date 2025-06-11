@@ -35,7 +35,7 @@ Note that the master branch contains the source from the original Coin3D Sowin v
 
 # SoWin Build Instructions
 
-These instructions focus on building the SoWin GUI library using CMake. The instructions are geared towards a Windows 10 host development platform.
+These instructions focus on building the SoWin GUI library using CMake. The instructions are geared towards a Windows 10/11 host development platform.
 
 ## Run CMake
 
@@ -45,15 +45,17 @@ Use _cmake_ to generate a build environment with Visual Studio solutions and pro
 cmake -Hsowin -Bsowin_build -G "Visual Studio 17 2022" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D" -DBOOST_ROOT=C:\local\boost_1_66_0 -DSOWIN_BUILD_DOCUMENTATION=OFF
 ````
 
-This will create a **sowin_build** directory containing the build Makefile hierarchy.
+This will create a **sowin_build** directory containing the build Visual Studio hierarchy. A Visual Studio Solution, SoWin.sln, will be created as well as the .vxproj project files.
 
 ## Build SoWin
 
-Build the SoWin library, **SoWin1.dll**:
+Build the SoWin library, **SoWin1.dll**. In the Microsoft **cmd.exe** terminal, run:
 
 ````
 cmake --build sowin_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
+
+The **SoWin1.dll** artifact will be in _sowin_build/bin_ and the accompanying library definition, **SoWin1.lib**, will be in _sowin_build/lib_.
 
 >[!Note]
 > Use "_--config Debug_" to build the debug version of the library.
@@ -69,4 +71,4 @@ cmake --build sowin_build --target INSTALL --config Release -- /nologo /verbosit
 >[!Note]
 > Use "_--config Debug_" to install the debug version of the library.
 
-The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _???_ directory. The manual pages are installed into _???_.
+The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _???_ directory.
