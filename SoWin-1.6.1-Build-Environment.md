@@ -13,10 +13,10 @@ This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These 
 SoWin has the following dependencies:
 
 * Git
-* Microsoft Visual Studio 2017
-* CMake v3.22.2
+* Microsoft Visual Studio 2022
+* CMake v3.29.9
 * Boost Libraries v1.66.0
-* Doxygen v1.9.3
+* Doxygen v1.14.0
 * Coin v4.0.0
 
 See [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows) for information on installing these dependencies.
