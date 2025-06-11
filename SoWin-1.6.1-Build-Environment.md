@@ -7,6 +7,7 @@ This page describes how to build version 1.6.1 the SoWin GUI for Coin 3D. These 
   * [Run CMake](#run-cmake)
   * [Build SoWin](#build-sowin)
   * [Install SoWin](#install-sowin)
+* [Build CMake Package](#build-cmake-package)
 
 # Dependencies
 
@@ -71,4 +72,19 @@ cmake --build sowin_build --target INSTALL --config Release -- /nologo /verbosit
 >[!Note]
 > Use "_--config Debug_" to install the debug version of the library.
 
-The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _???_ directory.
+The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files will be installed in the _C:\Coin3D\include_ directory. HTML pages are populated in the _C:\Coin3D\share\doc\SoWin\html_ directory.
+
+# Build CMake Package
+
+## Install NSIS
+
+If you intend to generate an installation package of the Coin library on Windows, [NSIS](https://nsis.sourceforge.io/Download) is required.
+
+## Create Package
+
+To create a package description for CMake, do the following:
+
+~~~~~
+cd sowin_build/cpack.d
+cpack --config windows.cmake
+~~~~~
