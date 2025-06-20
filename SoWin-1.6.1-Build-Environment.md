@@ -76,6 +76,14 @@ The library will be installed in _C:\Coin3D\lib\SoWin1.dll_. The header files wi
 
 # Build CMake Package
 
+CPack is a tool within CMake that generates installers and packages for software projects.
+
+cpack.d is not created by default. To create a build environment with cpack.d, add **-DCOIN_USE_CPACK=ON** to the CMake generation command above. For example:
+
+````
+cmake -Hsowin -Bsowin_build -G "Visual Studio 17 2022" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DCMAKE_PREFIX_PATH="C:\Coin3D" -DBOOST_ROOT=C:\local\boost_1_66_0 -DSOWIN_BUILD_DOCUMENTATION=OFF -DCOIN_USE_CPACK=ON
+````
+
 ## Install NSIS
 
 If you intend to generate an installation package of the Coin library on Windows, [NSIS](https://nsis.sourceforge.io/Download) is required.
