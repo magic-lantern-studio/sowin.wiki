@@ -14,7 +14,7 @@ This version of SoWin should work independently of Magic Lantern and may be used
 
 This library is dependent on the [Coin](https://github.com/magic-lantern-studio/coin) project. Please build and install that project prior to building SoWin.
 
-SoWin is built using CMake tools. It is maintained and tested on the Windows 10 platform.
+SoWin is built using CMake tools. It is maintained and tested on the Windows 10/11 platform.
 
 For information on how to build SoWin:
 
