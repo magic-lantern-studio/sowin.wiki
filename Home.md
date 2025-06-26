@@ -1,4 +1,4 @@
-# Welcome to the sowin wiki!
+Welcome to the sowin wiki!
 
 SoWin is a Windows GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. SoWin is derived from SoWin v1.6.1 with modifications made to support the Wizzer Works Magic Lantern projects.
 
