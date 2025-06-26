@@ -10,13 +10,13 @@ From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM)
 
 The old web site [www.coin3d.org](http://www.coin3d.org/) has been shut down and is no longer active. The [Bitbucket web site](https://bitbucket.org/Coin3D/coin/wiki/Home) has been deprecated with the source moved to the [Github web site](https://github.com/coin3d/sowin).
 
-## Wizzer Works Offering
+# Wizzer Works Offering
 
 This project was created to provide a working version of SoWin that is compatible with the Wizzer Works Magic Lantern project. Future versions of Magic Lantern will continue to track any work done in the original project at (https://github.com/coin3d/sowin).
 
 This version of SoWin should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The ***master*** branch is the original source obtained from the Github web site.
 
-## Build Environment
+# Build Environment
 
 This library is dependent on the [Coin](https://github.com/magic-lantern-studio/coin) project. Please build and install that project prior to building SoWin.
 
@@ -26,3 +26,6 @@ For information on how to build SoWin:
 
 * [[SoWin 1.6.2 Build Environment]]
 
+# Documentation
+
+Online documentation for the SoWin library can be found [here](https://www.coin3d.org/sowin/).
